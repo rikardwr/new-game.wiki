@@ -1,1 +1,0 @@
-Standar Asset
