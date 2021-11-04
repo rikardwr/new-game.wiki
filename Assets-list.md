@@ -7,3 +7,4 @@ Asset list
 * Blender
 * Base Man
 * Hero nad Opponents Animation
+* melee warrior animations
