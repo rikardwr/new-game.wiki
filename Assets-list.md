@@ -5,3 +5,4 @@ Asset list
 * Adventure_Character
 * DungeonCharacters
 * Blender
+* Base Man
