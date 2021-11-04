@@ -6,3 +6,4 @@ Asset list
 * DungeonCharacters
 * Blender
 * Base Man
+* Hero nad Opponents Animation
