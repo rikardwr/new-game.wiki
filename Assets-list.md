@@ -8,3 +8,5 @@ Asset list
 * Base Man
 * Hero nad Opponents Animation
 * melee warrior animations
+* 18 High Resolution Wall Textures
+* Old yellow concrete
