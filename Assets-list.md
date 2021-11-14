@@ -10,3 +10,5 @@ Asset list
 * melee warrior animations
 * 18 High Resolution Wall Textures
 * Old yellow concrete
+* Basic Motions FREE
+* Golden Tiger
