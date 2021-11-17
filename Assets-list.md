@@ -26,4 +26,3 @@ Asset list
 * Wooden Barricades
 * Wooden Chairs 2 Variations
 * Yughues Free Palm Trees
-*
