@@ -1,1 +1,1 @@
-Welcome to the new-game wiki!
+![](https://imgur.com/a/XaY7GSJ)
