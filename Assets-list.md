@@ -25,6 +25,21 @@ Asset list
 * Wooden Chairs 2 Variations
 * Yughues Free Palm Trees
 * Lowpoly Medieval Peasants - Free pack
+* Floor materials pack
+* YughuesFreeBushes2018
+* Ancient_ruins_02
+* Dynamic Flickering Light
+* VillagePack
+* Food Pack Mixed
+* Simple Fantasy GUI
+* Medieval Structure Kit
+* PBRRiggedSkeletonandBoneCollection
+* Medieval Fence Pack
+* RPG Game Music
+* Free Desert Plants
+
+
+
 
 References:
 * Brackeys Youtube:
