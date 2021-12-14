@@ -3,7 +3,6 @@ Asset list
 * Starter assets
 * terrain tools simple asset pack
 * Adventure_Character
-* DungeonCharacters
 * Blender
 * Base Man
 * Hero nad Opponents Animation
@@ -11,7 +10,6 @@ Asset list
 * 18 High Resolution Wall Textures
 * Old yellow concrete
 * Basic Motions FREE
-* Golden Tiger
 * Classic Skybox
 * Conifers [BOTD]
 * Desert Buildings Modular
