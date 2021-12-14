@@ -30,4 +30,4 @@ Asset list
 
 References:
 * Brackeys Youtube:
-Dialog System: https://www.youtube.com/watch?v=_nRzoTzeyxU
+- [Dialog System](https://www.youtube.com/watch?v=_nRzoTzeyxU)
