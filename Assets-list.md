@@ -29,4 +29,5 @@ Asset list
 * Lowpoly Medieval Peasants - Free pack
 
 References:
-* Brackeys Youtube
+* Brackeys Youtube:
+Dialog System: https://www.youtube.com/watch?v=_nRzoTzeyxU
